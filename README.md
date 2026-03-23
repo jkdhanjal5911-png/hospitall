@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hospital Management System
 
 A web-based Hospital Management System built using Node.js, Express, MySQL, and EJS templates.
@@ -153,3 +154,6 @@ The project has the following folder structure:
   - scripts
   - styles
   - index.html
+=======
+# hospitall
+>>>>>>> 5d8e12668c453642dc36d4af42bcfc5f19b0892d
